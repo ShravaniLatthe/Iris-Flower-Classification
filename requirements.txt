@@ -1,0 +1,15 @@
+pip show streamlit
+pip show scikit-learn
+pip show pandas
+pip show numpy
+pip show matplotlib
+pip show Pillow
+pip show joblib
+
+streamlit==1.49.1
+scikit-learn==1.9.0
+pandas==2.3.1
+numpy==2.3.2
+matplotlib==3.10.5
+Pillow==11.3.0
+joblib==1.5.2
